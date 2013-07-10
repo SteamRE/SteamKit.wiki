@@ -1,0 +1,16 @@
+## Ports
+Here you can find a list of ports of SteamKit2 or attempts at designing libraries similar in nature, but in other languages.
+
+Working on a port? Feel free to [file an issue](https://github.com/SteamRE/SteamKit/issues) and we'll list it on this page.
+
+### JavaScript (node.js)
+* [node-steam](https://github.com/seishun/node-steam) by [Nicholas (seishun)](https://github.com/seishun)
+
+### Java
+* [SteamKit-Java](https://github.com/Top-Cat/SteamKit-Java) by [Thomas Cheyney (Top-Cat)](https://github.com/Top-Cat)
+
+### Python
+* [PySteamKit](https://bitbucket.org/AzuiSleet/pysteamkit) by [Ryan Kistner (AzuiSleet)](https://bitbucket.org/AzuiSleet)
+
+### C++
+* [Steam++](https://github.com/seishun/SteamPP) by [Nicholas (seishun)](https://github.com/seishun)
