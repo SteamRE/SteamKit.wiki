@@ -13,3 +13,6 @@ Working on a port? Feel free to [file an issue](https://github.com/SteamRE/Steam
 
 ### C++
 * [Steam++](https://github.com/seishun/SteamPP) by [Nicholas (seishun)](https://github.com/seishun)
+
+### Go
+* [go-steam](https://github.com/Philipp15b/go-steam) by [Philipp Schröer (Philipp15b)](https://github.com/Philipp15b)
