@@ -6,11 +6,11 @@ For example, previously declarations for `JobCallback` looked like this
 ```csharp
 ...
 
-new JobCallback<SteamApps.AppInfoCallback>( OnAppInfoFunction, myCallbackManager );
+new JobCallback<SteamApps.AppInfoCallback>( OnAppInfo, callbackMgr );
 
 ...
 
-void OnAppInfoFunction( SteamApps.AppInfoCallback callback, JobID jobId )
+void OnAppInfo( SteamApps.AppInfoCallback callback, JobID jobId )
 {
     // do something with this info
 }
@@ -20,11 +20,11 @@ Beginning with version 1.6 of SteamKit, the syntax has been simplified to this:
 ```csharp
 ...
 
-new Callback<SteamApps.AppInfoCallback>( OnAppInfoFunction, myCallbackManager );
+new Callback<SteamApps.AppInfoCallback>( OnAppInfo, callbackMgr );
 
 ...
 
-void OnAppInfoFunction( SteamApps.AppInfoCallback callback )
+void OnAppInfo( SteamApps.AppInfoCallback callback )
 {
     // the jobid is available as a member of the |callback| object
 }
