@@ -1,6 +1,6 @@
 Beginning with SteamKit 1.6.4, binary KeyValues behaviour has been fixed, but this fix is a breaking change.
 
-**If you use `KeyValue.ReadAsBinary` or `KeyValue.LoadFromFile(..., asBinary: true)`, the resulting structure has changed.** If you do not, you can likely ignore this article.
+**If you use `KeyValue.ReadAsBinary` or `KeyValue.LoadAsBinary`, the resulting structure has changed.** If you do not, you can likely ignore this article.
 
 Due to a bug in the deserializer, the object structure used to have a dummy top-level `KeyValue` object, and the actual object was the sole child.
 
