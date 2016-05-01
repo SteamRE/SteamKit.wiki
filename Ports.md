@@ -9,6 +9,7 @@ Working on a port? Feel free to [file an issue](https://github.com/SteamRE/Steam
 * [SteamKit-Java](https://github.com/Top-Cat/SteamKit-Java) by [Thomas Cheyney (Top-Cat)](https://github.com/Top-Cat)
 
 ### Python
+* [steam](https://github.com/ValvePython/steam) by [Rossen Georgiev (rossengeorgiev)](https://github.com/rossengeorgiev)
 * [PySteamKit](https://bitbucket.org/AzuiSleet/pysteamkit) by [Ryan Kistner (AzuiSleet)](https://bitbucket.org/AzuiSleet)
 
 ### C++
