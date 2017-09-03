@@ -2,23 +2,19 @@
 
 1. Ensure all Samples run correctly
 2. Ensure all unit tests pass
+3. Ensure CI passes
 
 ## Update and Deployment checklist
 
 1. Update the version number in `AssemblyInfo.cs`.
-2. Update the version number in the nuspec.
-3. Update the release notes URL in the nuspec.
-4. Draft a [release](https://github.com/SteamRE/SteamKit/releases) on GitHub.
-5. Add a section for the new version to the top of `changes.txt`
-6. Commit and tag the release with `git tag`. The tag should be `SteamKit_X.Y.Z`.
-7. Clean and rebuild in `Release` configuration.
-8. Run `nuget pack` to build the nupkg.
-9. Run `git push` to update `HEAD` on the `master` branch.
-10. Run `git push --tags` to push the new commits and tag.
-11. Update the release on GitHub with the new tag name.
-12. Publish the release on GitHub.
-13. Run `nuget push` to upload the nupkg to the NuGet gallery.
+1. Update the release notes URL in the csproj.
+1. Add a section for the new version to the top of `changes.txt`.
+1. Commit and tag the release with `git tag`. The tag should be `X.Y.Z`, i.e. the raw version number. For a prerelease, use `X.Y.Z-suffix`, e.g. `2.0.0-beta4`.
+1. Run `git push` to update `HEAD` on the `master` branch.
+1. Run `git push --tags` to push the new commits and tag. If you want to push just your new tag, use `git push origin tag-name`.
+1. Add a changelog to the automatically-created GitHub Release. This should match `changes.txt`.
+1. Publish the GitHub Release.
 
 ## Post-checklist
 
-1. If any other SteamRE projects (e.g. [DepotDownloader](https://github.com/SteamRE/DepotDownloader)) require the newer version, run `Install-Package` from the Package Manager Console to update the dependency. Commit and push.
+1. If any other SteamRE projects (e.g. [DepotDownloader](https://github.com/SteamRE/DepotDownloader)) require the newer version, update the NuGet dependency and make any other required code changes.
