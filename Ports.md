@@ -6,6 +6,7 @@ Working on a port? Feel free to [file an issue](https://github.com/SteamRE/Steam
 * [node-steam](https://github.com/seishun/node-steam) by [Nicholas (seishun)](https://github.com/seishun)
 
 ### Java
+* [JavaSteam](https://github.com/Longi94/JavaSteam) by [Long Tran (Longi94)](https://github.com/Longi94)
 * [SteamKit-Java](https://github.com/Top-Cat/SteamKit-Java) by [Thomas Cheyney (Top-Cat)](https://github.com/Top-Cat)
 
 ### Python
