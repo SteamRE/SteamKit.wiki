@@ -23,11 +23,11 @@ For a list of people who have helped by contributing to the project in the past 
 ## Contact
 The best place to stop by for support would be our IRC channel.
 
-Here you'll be able to ask Steam and SteamKit2 related questions to an audience of people that may be familiar with the topic at hand.
+Here you'll be able to ask Steam and SteamKit related questions to an audience of people that may be familiar with the topic at hand.
 
 See the [[IRC Etiquette]] page for some tips on how to ask questions in our channel.
 
-Network: irc.gamesurge.net  
-Channel: #opensteamworks
+Network: irc.freenode.net 
+Channel: #steamkit
 
-If you don't have an IRC client, try [GameSurge webchat](https://webchat.gamesurge.net/?channels=opensteamworks&uio=OT10cnVlJjExPTI1Ng31).
+If you don't have an IRC client, try [freenode webchat](https://webchat.freenode.net/).
