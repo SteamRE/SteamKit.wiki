@@ -9,7 +9,7 @@
 1. Update the version number in `Directory.Build.props`.
 1. Update the release notes URL (`PackageReleaseNotes`) in the csproj.
 1. Add a section for the new version to the top of `changes.txt`.
-1. Create and publish a GitHub Release. The corresponding tag must be the three-digit build number (e.g. `1.2.3`) with no leading `v`.
+1. Create and publish a GitHub Release. The corresponding tag must be a valid SemVer identifier which will be used as the NuGet package version.
 
 ## Post-checklist
 
