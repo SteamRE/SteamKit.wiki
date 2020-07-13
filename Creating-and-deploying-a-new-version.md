@@ -6,14 +6,10 @@
 
 ## Update and Deployment checklist
 
-1. Update the version number in `AssemblyInfo.cs`.
+1. Update the version number in `Directory.Build.props`.
 1. Update the release notes URL (`PackageReleaseNotes`) in the csproj.
 1. Add a section for the new version to the top of `changes.txt`.
-1. Commit and tag the release with `git tag`. The tag should be `X.Y.Z`, i.e. the raw version number. For a prerelease, use `X.Y.Z-suffix`, e.g. `2.0.0-beta.4`.
-1. Run `git push` to update `HEAD` on the `master` branch.
-1. Run `git push --tags` to push the new commits and tag. If you want to push just your new tag, use `git push origin tag-name`.
-1. Add a changelog to the automatically-created GitHub Release. This should match `changes.txt`.
-1. Publish the GitHub Release.
+1. Create and publish a GitHub Release. The corresponding tag must be the three-digit build number (e.g. `1.2.3`) with no leading `v`.
 
 ## Post-checklist
 
