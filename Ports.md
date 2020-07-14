@@ -18,3 +18,6 @@ Working on a port? Feel free to [file an issue](https://github.com/SteamRE/Steam
 
 ### Go
 * [go-steam](https://github.com/Philipp15b/go-steam) by [Philipp Schröer (Philipp15b)](https://github.com/Philipp15b)
+
+### Rust
+* [SteamHelper](https://github.com/saskenuba/SteamHelper-rs) by [Martin Mariano (saskenuba)](https://github.com/saskenuba)
