@@ -27,7 +27,7 @@ Here you'll be able to ask Steam and SteamKit related questions to an audience o
 
 See the [[IRC Etiquette]] page for some tips on how to ask questions in our channel.
 
-Network: irc.freenode.net  
-Channel: #steamkit
+Network: irc.libera.chat
+Channel: #steamre
 
-If you don't have an IRC client, try [freenode webchat](https://webchat.freenode.net/).
+If you don't have an IRC client, try [libera webchat](https://web.libera.chat/#steamre).
