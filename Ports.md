@@ -3,7 +3,7 @@ Here you can find a list of ports of SteamKit2 or attempts at designing librarie
 Working on a port? Feel free to [file an issue](https://github.com/SteamRE/SteamKit/issues) and we'll list it on this page.
 
 ### JavaScript (node.js)
-* [node-steam](https://github.com/seishun/node-steam) by [Nicholas (seishun)](https://github.com/seishun)
+* [node-steam-user](https://github.com/DoctorMcKay/node-steam-user) by [DoctorMcKay](https://github.com/DoctorMcKay)
 
 ### Java
 * [JavaSteam](https://github.com/Longi94/JavaSteam) by [Long Tran (Longi94)](https://github.com/Longi94)
