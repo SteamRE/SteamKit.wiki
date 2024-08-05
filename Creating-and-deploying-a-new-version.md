@@ -6,6 +6,8 @@
 
 ## Update and Deployment checklist
 
+Note: Do not use `Alpha` for tags because it is used by automatic pushes to Github packages.
+
 1. Update the version number in `Directory.Build.props`.
 1. Update the release notes URL (`PackageReleaseNotes`) in the csproj.
 1. Add a section for the new version to the top of `changes.txt`.
