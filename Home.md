@@ -1,21 +1,21 @@
-SteamKit2 is a .NET library designed to interoperate with Valve's [Steam network](http://store.steampowered.com/about/). It aims to provide a simple, yet extensible, interface to perform various actions on the network.
+SteamKit *(also known as SteamKit2)* is a .NET library designed to interoperate with Valve's [Steam network](http://store.steampowered.com/about/). It aims to provide a simple, yet extensible, interface to perform various actions on the network.
 
 
 ## Installing
-For information on how to get SteamKit2 and add it to your project, please check the [[Installation Guide|Installation]].
+For information on how to get SteamKit and add it to your project, please check the [[Installation Guide|Installation]].
 
 
 ## Using
-Check the [[Getting Started]] page for a crash-course in using SteamKit2 in your project.
+Check the [[Getting Started]] page for a crash-course in using SteamKit in your project.
 
 If you're adventurous and you'd rather learn by example, check out the [sample projects](https://github.com/SteamRE/SteamKit/tree/master/Samples).
 
 
 ## Ports
-.NET not your thing? Check the [[Ports]] page for a list of libraries similar in nature to SteamKit2, but written in other languages.
+.NET not your thing? Check the [[Ports]] page for a list of libraries similar in nature to SteamKit, but written in other languages.
 
 ## Contributing
-If you are interested in contributing to the SteamKit2 project, check the [[Contributing]] page.
+If you are interested in contributing to the SteamKit project, check the [[Contributing]] page.
 
 For a list of people who have helped by contributing to the project in the past and present, see the [contributors](https://github.com/SteamRE/SteamKit/graphs/contributors) page.
 
