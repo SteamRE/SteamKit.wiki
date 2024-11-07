@@ -1,4 +1,4 @@
-Here you can find a list of ports of SteamKit2 or attempts at designing libraries similar in nature, but in other languages.
+Here you can find a list of ports of SteamKit or attempts at designing libraries similar in nature, but in other languages.
 
 Working on a port? Feel free to [file an issue](https://github.com/SteamRE/SteamKit/issues) and we'll list it on this page.
 
