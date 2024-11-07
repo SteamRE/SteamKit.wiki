@@ -1,6 +1,6 @@
-If you're interested in contributing to the SteamKit2 project, feel free to [fork our repo](https://github.com/SteamRE/SteamKit/fork) and send pull requests our way.
+If you're interested in contributing to the SteamKit project, feel free to [fork our repo](https://github.com/SteamRE/SteamKit/fork) and send pull requests our way.
 
-We're interested in missing feature implementations, bug fixes, or anything that can help make SteamKit2 better.
+We're interested in missing feature implementations, bug fixes, or anything that can help make SteamKit better.
 
 
 ## Style
