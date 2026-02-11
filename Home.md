@@ -6,8 +6,6 @@ For information on how to get SteamKit and add it to your project, please check 
 
 
 ## Using
-Check the [[Getting Started]] page for a crash-course in using SteamKit in your project.
-
 If you're adventurous and you'd rather learn by example, check out the [sample projects](https://github.com/SteamRE/SteamKit/tree/master/Samples).
 
 
